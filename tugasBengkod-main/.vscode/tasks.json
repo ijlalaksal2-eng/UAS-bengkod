@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Laravel: start server",
+            "type": "shell",
+            "command": "php",
+            "args": [
+                "artisan",
+                "serve",
+                "--host=127.0.0.1",
+                "--port=8000"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}\\Bengkod-main"
+            },
+            "isBackground": true,
+            "problemMatcher": {
+                "owner": "custom",
+                "pattern": [
+                    {
+                        "regexp": "^(.+):(\\d+):\\s*(.+)$",
+                        "file": 1,
+                        "line": 2,
+                        "message": 3
+                    }
+                ],
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": ".*",
+                    "endsPattern": "Server running on"
+                }
+            }
+        }
+    ]
+}
